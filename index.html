@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz HTML</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="quiz-container">
+
+    <h1>Quiz de HTML</h1>
+
+    <!-- Barra de progresso -->
+    <div class="barra">
+      <div class="progresso" id="progresso"></div>
+    </div>
+
+    <!-- Pergunta -->
+    <div id="quiz">
+      <h2 id="pergunta"></h2>
+
+      <div id="respostas"></div>
+
+      <button id="proximo">Próxima</button>
+    </div>
+
+    <!-- Resultado -->
+    <div id="resultado" class="oculto">
+      <h2 id="pontuacao"></h2>
+      <p id="mensagem"></p>
+
+      <button onclick="location.reload()">
+        Jogar Novamente
+      </button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
